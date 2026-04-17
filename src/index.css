@@ -1,0 +1,49 @@
+:root {
+  font-family:
+    Inter, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei',
+    system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #594b52;
+  background:
+    radial-gradient(circle at top, rgba(255, 245, 249, 0.95), rgba(255, 247, 241, 0.92) 28%, rgba(242, 248, 255, 0.95) 72%),
+    linear-gradient(180deg, #fffaf8 0%, #fff4f7 46%, #eef6ff 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  overscroll-behavior: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
